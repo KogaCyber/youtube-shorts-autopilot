@@ -1,0 +1,25 @@
+# Environment
+.env
+venv/
+.venv/
+
+# Output
+output/
+logs/
+
+# Sensitive data
+data/youtube_token.json
+data/client_secret.json
+data/shorts.db
+tg_session/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store

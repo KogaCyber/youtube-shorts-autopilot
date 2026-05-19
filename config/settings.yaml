@@ -1,0 +1,59 @@
+ai:
+  provider: "openai"
+  model: "gpt-4o-mini"
+
+pexels:
+  api_key: ""
+
+youtube:
+  client_secrets_file: "config/client_secret.json"
+  token_file_en: "config/youtube_token_en.json"
+  token_file_ru: "config/youtube_token_ru.json"
+
+tts:
+  en_voice: "en-US-ChristopherNeural"
+  ru_voice: "ru-RU-DmitryNeural"
+
+video:
+  width: 1080
+  height: 1920
+  fps: 30
+  max_duration: 59
+
+niche:
+  name: "animals"
+  topics_en:
+    - "what happens if you give a hippo a watermelon"
+    - "why cats are afraid of cucumbers"
+    - "how strong is a gorilla punch"
+    - "what happens if you stare at an owl"
+    - "why flamingos stand on one leg"
+    - "how fast can a cheetah actually run"
+    - "what happens if an elephant steps on you"
+    - "why sharks don't attack dolphins"
+    - "how smart are octopuses really"
+    - "what if a mantis shrimp punched you"
+    - "why crocodiles haven't evolved in millions of years"
+    - "how do chameleons actually change color"
+    - "what happens when a snake eats something too big"
+    - "why honey badgers fear nothing"
+    - "how do dogs actually see the world"
+  topics_ru:
+    - "что будет если дать бегемоту арбуз"
+    - "почему кошки боятся огурцов"
+    - "какой силы удар гориллы"
+    - "что будет если смотреть сове в глаза"
+    - "почему фламинго стоят на одной ноге"
+    - "что будет если слон наступит на тебя"
+    - "почему акулы не нападают на дельфинов"
+    - "насколько умны осьминоги на самом деле"
+    - "что будет если рак-богомол ударит тебя"
+    - "почему крокодилы не эволюционировали миллионы лет"
+    - "как хамелеоны на самом деле меняют цвет"
+    - "что будет если змея проглотит слишком большую добычу"
+    - "почему медоеду все равно на всех"
+    - "как собаки видят мир на самом деле"
+    - "что будет если встретить медведя в лесу"
+
+db:
+  path: "data/shorts.db"

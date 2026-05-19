@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  shorts-bot:
+    build: .
+    container_name: youtube-shorts-bot
+    env_file: .env
+    sysctls:
+      - net.ipv6.conf.all.disable_ipv6=1
+    volumes:
+      - ./output:/app/output
+      - ./data:/app/data  # includes youtube_token.json + client_secret.json
+      - ./assets:/app/assets
+      # Optional: mount a Telethon session file for TG notifications.
+      # - ./tg_session/channel_history.session:/data/channel_history.session:ro
+    restart: "no"
